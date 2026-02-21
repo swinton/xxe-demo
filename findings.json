@@ -1,0 +1,142 @@
+{
+  "data": [
+    {
+      "attributes": {
+        "cause_of_failure": false,
+        "description": "\n## Details\n\nFor convenience, XML documents can use system identifiers to enable access to stored content, whether local or remote. The XML processor then uses the system identifier to access the resource rather than using the URI. When this weakness exists, the application permits user-supplied data, which could include the address of an XML external identity, to be passed directly to the XML parser. The application will then attempt to retrieve documents from outside of secure, controlled areas.\n\nAttackers can exploit this weakness to expose sensitive data, execute port scanning on the server side, or launch a denial-of-service attack (DoS) such as Billion Laughs.\n\n## Best practices for prevention\n* When possible, disable loading of data from external entities. The method of doing this will vary based on the language and XML parser being used.\n* Use a local, static document type definitions (DTDs) and ensure that external DTDs are disallowed entirely.\n* If user input cannot be avoided, perform validation against an allowlist of possible data sources. However, as long as external DTDs are allowed, XML code remains inherently vulnerable to attacks exploiting this weakness.",
+        "evidence": [
+          {
+            "flow": [
+              {
+                "file_path": "src/main/java/com/example/xxedemo/ParseController.java",
+                "from_column": 41,
+                "from_line": 27,
+                "to_column": 64,
+                "to_line": 27
+              },
+              {
+                "file_path": "src/main/java/com/example/xxedemo/ParseController.java",
+                "from_column": 41,
+                "from_line": 27,
+                "to_column": 64,
+                "to_line": 27
+              },
+              {
+                "file_path": "src/main/java/com/example/xxedemo/ParseController.java",
+                "from_column": 64,
+                "from_line": 28,
+                "to_column": 67,
+                "to_line": 28
+              },
+              {
+                "file_path": "src/main/java/com/example/xxedemo/XmlParserService.java",
+                "from_column": 39,
+                "from_line": 22,
+                "to_column": 57,
+                "to_line": 22
+              },
+              {
+                "file_path": "src/main/java/com/example/xxedemo/XmlParserService.java",
+                "from_column": 17,
+                "from_line": 29,
+                "to_column": 28,
+                "to_line": 29
+              },
+              {
+                "file_path": "src/main/java/com/example/xxedemo/XmlParserService.java",
+                "from_column": 17,
+                "from_line": 29,
+                "to_column": 37,
+                "to_line": 29
+              },
+              {
+                "file_path": "src/main/java/com/example/xxedemo/XmlParserService.java",
+                "from_column": 42,
+                "from_line": 28,
+                "to_column": 62,
+                "to_line": 28
+              },
+              {
+                "file_path": "src/main/java/com/example/xxedemo/XmlParserService.java",
+                "from_column": 38,
+                "from_line": 28,
+                "to_column": 10,
+                "to_line": 30
+              },
+              {
+                "file_path": "src/main/java/com/example/xxedemo/XmlParserService.java",
+                "from_column": 24,
+                "from_line": 28,
+                "to_column": 37,
+                "to_line": 28
+              }
+            ],
+            "source": "execution_flow"
+          }
+        ],
+        "finding_type": "sast",
+        "key": "UNDEFINED-9d959252-d845-4c87-bfb6-d257addcf8d5",
+        "locations": [
+          {
+            "file_path": "src/main/java/com/example/xxedemo/ParseController.java",
+            "from_column": 27,
+            "from_line": 28,
+            "to_column": 63,
+            "to_line": 28,
+            "type": "source"
+          }
+        ],
+        "policy_modifications": [],
+        "problems": [
+          {
+            "default_configuration": {
+              "severity": "high"
+            },
+            "help": {
+              "markdown": ""
+            },
+            "id": "java/XXE",
+            "name": "XXE",
+            "properties": {
+              "categories": [
+                "Security"
+              ],
+              "cwe": [
+                "CWE-611"
+              ],
+              "example_commit_descriptions": [],
+              "example_commit_fixes": [],
+              "precision": "very-high",
+              "repo_dataset_size": 58,
+              "tags": [
+                "java",
+                "XXE",
+                "Security",
+                "SourceServer",
+                "SourceHttpBody",
+                "Taint"
+              ]
+            },
+            "short_description": {
+              "markdown": "XML External Entity (XXE) Injection"
+            },
+            "source": "snyk_code_rule"
+          },
+          {
+            "id": "CWE-611",
+            "source": "cwe"
+          }
+        ],
+        "rating": {
+          "severity": "high"
+        },
+        "risk": {},
+        "title": "XML External Entity (XXE) Injection"
+      },
+      "id": "2478c4b3-e47b-44fd-bd1b-2ab98d94a43d",
+      "links": {},
+      "relationships": {},
+      "type": "findings"
+    }
+  ]
+}
