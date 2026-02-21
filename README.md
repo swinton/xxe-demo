@@ -25,3 +25,78 @@ No other vulnerabilities are intentionally present.
 ## Vulnerable Component
 
 The vulnerability exists in:
+
+```
+src/main/java/com/example/xxedemo/XmlParserService.java
+```
+
+
+Specifically:
+
+```java
+DocumentBuilderFactory dbf = DocumentBuilderFactory.newInstance();
+DocumentBuilder builder = dbf.newDocumentBuilder();
+Document doc = builder.parse(...);
+```
+
+The parser is created without disabling:
+
+* DOCTYPE declarations
+* External entity resolution
+* External DTD loading
+
+## Project Structure
+
+```
+xxe-demo/
+├── build.gradle
+├── settings.gradle
+└── src/main/java/com/example/xxedemo/
+    ├── XxeDemoApplication.java
+    ├── ParseController.java
+    └── XmlParserService.java
+```
+
+## Running the Application
+
+### Prerequisites
+
+* Java 17+
+* Gradle (or use included wrapper)
+
+### Start the server
+
+```shell
+./gradlew bootRun
+```
+
+Server starts on:
+
+```
+http://localhost:8080
+```
+
+### Endpoint
+
+Example benign request:
+
+```shell
+curl \
+  -H "Content-Type: application/xml" \
+  --data "<root>Hello World</root>" \
+  http://localhost:8080/parse
+```
+
+Response:
+
+```
+Hello World
+```
+
+___
+
+## Disclaimer
+
+This project contains intentionally vulnerable code for research and educational purposes only.
+
+Do not deploy this application in production environments.
