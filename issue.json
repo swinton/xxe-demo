@@ -1,0 +1,99 @@
+{
+  "jsonapi": {
+    "version": "1.0"
+  },
+  "links": {
+    "self": "/rest/orgs/bacc7ce1-01ee-4350-91b1-dcd92302e822/issues?limit=10&scan_item.id=27f8423c-cc03-4970-9052-2d05f8114ca9&scan_item.type=project&type=code&version=2024-10-15",
+    "first": "/rest/orgs/bacc7ce1-01ee-4350-91b1-dcd92302e822/issues?limit=10&scan_item.id=27f8423c-cc03-4970-9052-2d05f8114ca9&scan_item.type=project&type=code&version=2024-10-15",
+    "last": "/rest/orgs/bacc7ce1-01ee-4350-91b1-dcd92302e822/issues?ending_before=end&limit=10&scan_item.id=27f8423c-cc03-4970-9052-2d05f8114ca9&scan_item.type=project&type=code&version=2024-10-15"
+  },
+  "data": [
+    {
+      "id": "2cd7cd42-64db-4775-9692-628258ab17a4",
+      "type": "issue",
+      "attributes": {
+        "classes": [
+          {
+            "id": "CWE-611",
+            "source": "CWE",
+            "type": "weakness"
+          }
+        ],
+        "coordinates": [
+          {
+            "created_at": "2026-02-21T23:06:31.669Z",
+            "is_fixable_manually": false,
+            "is_fixable_snyk": false,
+            "is_fixable_upstream": false,
+            "last_introduced_at": "2026-02-21T23:06:31.669Z",
+            "representations": [
+              {
+                "sourceLocation": {
+                  "commit_id": "31f2b23c75d59c2e63baf6e3fe8769a056b488fb",
+                  "file": "src/main/java/com/example/xxedemo/ParseController.java",
+                  "region": {
+                    "end": {
+                      "column": 63,
+                      "line": 28
+                    },
+                    "start": {
+                      "column": 27,
+                      "line": 28
+                    }
+                  }
+                }
+              }
+            ],
+            "state": "open",
+            "updated_at": "2026-02-21T23:06:31.669Z"
+          }
+        ],
+        "created_at": "2026-02-21T23:06:31.669Z",
+        "description": "XML External Entity (XXE) Injection",
+        "effective_severity_level": "high",
+        "ignored": false,
+        "key": "5bea915c-5668-464b-84ce-f2f1c133ad6e",
+        "key_asset": "27982558-b889-4c4f-bc4b-cd51884bd382",
+        "problems": [
+          {
+            "id": "5bea915c-5668-464b-84ce-f2f1c133ad6e",
+            "source": "SNYK",
+            "type": "vulnerability",
+            "updated_at": "2026-02-21T23:06:33.416144Z"
+          }
+        ],
+        "risk": {
+          "factors": [],
+          "score": {
+            "model": "v1",
+            "value": 850
+          }
+        },
+        "status": "open",
+        "title": "XML External Entity (XXE) Injection",
+        "type": "code",
+        "updated_at": "2026-02-21T23:06:31.669Z"
+      },
+      "relationships": {
+        "organization": {
+          "data": {
+            "id": "bacc7ce1-01ee-4350-91b1-dcd92302e822",
+            "type": "organization"
+          },
+          "links": {
+            "related": "/orgs/bacc7ce1-01ee-4350-91b1-dcd92302e822"
+          }
+        },
+        "scan_item": {
+          "data": {
+            "id": "27f8423c-cc03-4970-9052-2d05f8114ca9",
+            "type": "project"
+          },
+          "links": {
+            "related": "/orgs/bacc7ce1-01ee-4350-91b1-dcd92302e822/projects/27f8423c-cc03-4970-9052-2d05f8114ca9"
+          }
+        }
+      }
+    }
+  ]
+}
