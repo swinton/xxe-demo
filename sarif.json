@@ -1,0 +1,455 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "runs": [
+    {
+      "properties": {
+        "coverage": [
+          {
+            "files": 3,
+            "isSupported": true,
+            "lang": ".java",
+            "type": "SUPPORTED"
+          }
+        ]
+      },
+      "results": [
+        {
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "id": 0,
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "src/main/java/com/example/xxedemo/ParseController.java",
+                            "uriBaseId": "%SRCROOT%"
+                          },
+                          "region": {
+                            "endColumn": 64,
+                            "endLine": 27,
+                            "startColumn": 41,
+                            "startLine": 27
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "id": 1,
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "src/main/java/com/example/xxedemo/ParseController.java",
+                            "uriBaseId": "%SRCROOT%"
+                          },
+                          "region": {
+                            "endColumn": 64,
+                            "endLine": 27,
+                            "startColumn": 41,
+                            "startLine": 27
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "id": 2,
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "src/main/java/com/example/xxedemo/ParseController.java",
+                            "uriBaseId": "%SRCROOT%"
+                          },
+                          "region": {
+                            "endColumn": 67,
+                            "endLine": 28,
+                            "startColumn": 64,
+                            "startLine": 28
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "id": 3,
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "src/main/java/com/example/xxedemo/XmlParserService.java",
+                            "uriBaseId": "%SRCROOT%"
+                          },
+                          "region": {
+                            "endColumn": 57,
+                            "endLine": 22,
+                            "startColumn": 39,
+                            "startLine": 22
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "id": 4,
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "src/main/java/com/example/xxedemo/XmlParserService.java",
+                            "uriBaseId": "%SRCROOT%"
+                          },
+                          "region": {
+                            "endColumn": 28,
+                            "endLine": 29,
+                            "startColumn": 17,
+                            "startLine": 29
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "id": 5,
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "src/main/java/com/example/xxedemo/XmlParserService.java",
+                            "uriBaseId": "%SRCROOT%"
+                          },
+                          "region": {
+                            "endColumn": 37,
+                            "endLine": 29,
+                            "startColumn": 17,
+                            "startLine": 29
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "id": 6,
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "src/main/java/com/example/xxedemo/XmlParserService.java",
+                            "uriBaseId": "%SRCROOT%"
+                          },
+                          "region": {
+                            "endColumn": 62,
+                            "endLine": 28,
+                            "startColumn": 42,
+                            "startLine": 28
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "id": 7,
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "src/main/java/com/example/xxedemo/XmlParserService.java",
+                            "uriBaseId": "%SRCROOT%"
+                          },
+                          "region": {
+                            "endColumn": 10,
+                            "endLine": 30,
+                            "startColumn": 38,
+                            "startLine": 28
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "id": 8,
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "src/main/java/com/example/xxedemo/XmlParserService.java",
+                            "uriBaseId": "%SRCROOT%"
+                          },
+                          "region": {
+                            "endColumn": 37,
+                            "endLine": 28,
+                            "startColumn": 24,
+                            "startLine": 28
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fingerprints": {
+            "0": "2db84dd8d443371691c518167a4c97e551038f71f06ca7b5569c5c12eeb1f014",
+            "1": "bae06b0a.049c98e1.4567357f.58a2ef45.c0e417a5.0d476878.1a0c7c19.87dfd8cc.19689298.7f413d6f.33fa5dbe.fd867172.c0e417a5.7fda7c5e.1a0c7c19.54d46e25"
+          },
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/main/java/com/example/xxedemo/ParseController.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "endColumn": 63,
+                  "endLine": 28,
+                  "startColumn": 27,
+                  "startLine": 28
+                }
+              }
+            }
+          ],
+          "message": {
+            "arguments": [
+              "[the HTTP request body](0)",
+              "[flows](1),(2),(3),(4),(5),(6),(7)",
+              "[parse](8)"
+            ],
+            "markdown": "Unsanitized input from {0} {1} into {2}, which allows expansion of external entity references. This may result in a XXE attack leading to the disclosure of confidential data or denial of service.",
+            "text": "Unsanitized input from the HTTP request body flows into parse, which allows expansion of external entity references. This may result in a XXE attack leading to the disclosure of confidential data or denial of service."
+          },
+          "properties": {
+            "isAutofixable": false,
+            "priorityScore": 850,
+            "priorityScoreFactors": [
+              {
+                "label": true,
+                "type": "hotFileCodeFlow"
+              },
+              {
+                "label": true,
+                "type": "fixExamples"
+              }
+            ]
+          },
+          "ruleId": "java/XXE",
+          "ruleIndex": 0
+        }
+      ],
+      "tool": {
+        "driver": {
+          "name": "SnykCode",
+          "rules": [
+            {
+              "defaultConfiguration": {
+                "level": "error"
+              },
+              "help": {
+                "markdown": "\n## Details\n\nFor convenience, XML documents can use system identifiers to enable access to stored content, whether local or remote. The XML processor then uses the system identifier to access the resource rather than using the URI. When this weakness exists, the application permits user-supplied data, which could include the address of an XML external identity, to be passed directly to the XML parser. The application will then attempt to retrieve documents from outside of secure, controlled areas.\n\nAttackers can exploit this weakness to expose sensitive data, execute port scanning on the server side, or launch a denial-of-service attack (DoS) such as Billion Laughs.\n\n## Best practices for prevention\n* When possible, disable loading of data from external entities. The method of doing this will vary based on the language and XML parser being used.\n* Use a local, static document type definitions (DTDs) and ensure that external DTDs are disallowed entirely.\n* If user input cannot be avoided, perform validation against an allowlist of possible data sources. However, as long as external DTDs are allowed, XML code remains inherently vulnerable to attacks exploiting this weakness.",
+                "text": ""
+              },
+              "id": "java/XXE",
+              "name": "XXE",
+              "properties": {
+                "categories": [
+                  "Security"
+                ],
+                "cwe": [
+                  "CWE-611"
+                ],
+                "exampleCommitDescriptions": [],
+                "exampleCommitFixes": [
+                  {
+                    "commitURL": "https://github.com/vespa-engine/vespa/commit/610f41d9904de453ed3e4bfbbfb50700463fd670?diff=split#diff-d7960aa3dee113734822a81c452cf2c7579d243ab7760f7259ef060bb94179a7L-1",
+                    "lines": [
+                      {
+                        "line": "        DocumentBuilder docBuilder = null;\n",
+                        "lineChange": "removed",
+                        "lineNumber": 41
+                      },
+                      {
+                        "line": "        try { // XXE prevention\n",
+                        "lineChange": "added",
+                        "lineNumber": 39
+                      },
+                      {
+                        "line": "            dbf.setFeature(\"http://apache.org/xml/features/disallow-doctype-decl\", true);\n",
+                        "lineChange": "added",
+                        "lineNumber": 40
+                      },
+                      {
+                        "line": "        }\n",
+                        "lineChange": "added",
+                        "lineNumber": 41
+                      },
+                      {
+                        "line": "        catch (ParserConfigurationException e) {\n",
+                        "lineChange": "added",
+                        "lineNumber": 42
+                      },
+                      {
+                        "line": "            throw new IllegalStateException(\"Could not disallow-doctype-decl\", e);\n",
+                        "lineChange": "added",
+                        "lineNumber": 43
+                      },
+                      {
+                        "line": "        }\n",
+                        "lineChange": "added",
+                        "lineNumber": 44
+                      },
+                      {
+                        "line": "        DocumentBuilder docBuilder;\n",
+                        "lineChange": "added",
+                        "lineNumber": 45
+                      },
+                      {
+                        "line": "\n",
+                        "lineChange": "none",
+                        "lineNumber": 46
+                      },
+                      {
+                        "line": "        try {\n",
+                        "lineChange": "none",
+                        "lineNumber": 47
+                      },
+                      {
+                        "line": "            docBuilder = dbf.newDocumentBuilder();\n",
+                        "lineChange": "none",
+                        "lineNumber": 48
+                      },
+                      {
+                        "line": "            Document doc = docBuilder.parse(file);\n",
+                        "lineChange": "none",
+                        "lineNumber": 49
+                      }
+                    ]
+                  },
+                  {
+                    "commitURL": "https://github.com/wso2/carbon-device-mgt/commit/ee5b077e6a1fd074473adfe76905844d7bb3c6e1?diff=split#diff-dacd782d0ff47d46f712a406b833ebc0b402f99f819fd4953469687234066474L-1",
+                    "lines": [
+                      {
+                        "line": "import javax.xml.XMLConstants;\n",
+                        "lineChange": "added",
+                        "lineNumber": 23
+                      },
+                      {
+                        "line": "import javax.xml.parsers.DocumentBuilder;\n",
+                        "lineChange": "none",
+                        "lineNumber": 24
+                      },
+                      {
+                        "line": "import javax.xml.parsers.DocumentBuilderFactory;\n",
+                        "lineChange": "none",
+                        "lineNumber": 25
+                      },
+                      {
+                        "line": "import java.io.File;\n",
+                        "lineChange": "none",
+                        "lineNumber": 26
+                      },
+                      {
+                        "line": "\n",
+                        "lineChange": "none",
+                        "lineNumber": 27
+                      },
+                      {
+                        "line": "public class DataPublisherUtil {\n",
+                        "lineChange": "none",
+                        "lineNumber": 28
+                      },
+                      {
+                        "line": "\n",
+                        "lineChange": "none",
+                        "lineNumber": 29
+                      },
+                      {
+                        "line": "    public static Document convertToDocument(File file) throws DataPublisherConfigurationException {\n",
+                        "lineChange": "none",
+                        "lineNumber": 30
+                      },
+                      {
+                        "line": "        DocumentBuilderFactory factory = DocumentBuilderFactory.newInstance();\n",
+                        "lineChange": "none",
+                        "lineNumber": 31
+                      },
+                      {
+                        "line": "        factory.setNamespaceAware(true);\n",
+                        "lineChange": "none",
+                        "lineNumber": 32
+                      },
+                      {
+                        "line": "        try {\n",
+                        "lineChange": "none",
+                        "lineNumber": 33
+                      },
+                      {
+                        "line": "            DocumentBuilder docBuilder = factory.newDocumentBuilder();\n",
+                        "lineChange": "none",
+                        "lineNumber": 34
+                      },
+                      {
+                        "line": "            factory.setFeature(XMLConstants.FEATURE_SECURE_PROCESSING, true);\n",
+                        "lineChange": "added",
+                        "lineNumber": 35
+                      },
+                      {
+                        "line": "            return docBuilder.parse(file);\n",
+                        "lineChange": "none",
+                        "lineNumber": 36
+                      }
+                    ]
+                  },
+                  {
+                    "commitURL": "https://github.com/OpenOLAT/OpenOLAT/commit/a89d6adbb1ce9da9af7c987b61f19260fc4e0e6c?diff=split#diff-dcc6f458c28dadd022401d2b8275867afc3a023bfd3135b73ff1290661af516bL-1",
+                    "lines": [
+                      {
+                        "line": "\tparser.setFeature(XMLConstants.FEATURE_SECURE_PROCESSING, true);\n",
+                        "lineChange": "added",
+                        "lineNumber": 120
+                      },
+                      {
+                        "line": "\tparser.setFeature(\"http://apache.org/xml/features/disallow-doctype-decl\", true);\n",
+                        "lineChange": "added",
+                        "lineNumber": 121
+                      },
+                      {
+                        "line": "\tparser.setFeature(\"http://xml.org/sax/features/validation\", false);\n",
+                        "lineChange": "none",
+                        "lineNumber": 122
+                      },
+                      {
+                        "line": "} catch(Exception e) {\n",
+                        "lineChange": "none",
+                        "lineNumber": 123
+                      },
+                      {
+                        "line": "\tlog.error(\"Cannot deactivate validation\", e);\n",
+                        "lineChange": "none",
+                        "lineNumber": 124
+                      },
+                      {
+                        "line": "}\n",
+                        "lineChange": "none",
+                        "lineNumber": 125
+                      },
+                      {
+                        "line": "parser.parse(new InputSource(stream));\n",
+                        "lineChange": "none",
+                        "lineNumber": 126
+                      }
+                    ]
+                  }
+                ],
+                "precision": "very-high",
+                "repoDatasetSize": 58,
+                "tags": [
+                  "java",
+                  "XXE",
+                  "Security",
+                  "SourceServer",
+                  "SourceHttpBody",
+                  "Taint"
+                ]
+              },
+              "shortDescription": {
+                "text": "XML External Entity (XXE) Injection"
+              }
+            }
+          ],
+          "semanticVersion": "1.0.0",
+          "version": "1.0.0"
+        }
+      }
+    }
+  ],
+  "version": "2.1.0"
+}
