@@ -29,14 +29,14 @@ public class ParseController {
         return ResponseEntity.ok(rootText);
     }
 
-    // Convenience: allow posting as text/plain too, so curl is easy.
-    @PostMapping(
-            path = "/parse",
-            consumes = MediaType.TEXT_PLAIN_VALUE,
-            produces = MediaType.TEXT_PLAIN_VALUE
-    )
-    public ResponseEntity<String> parsePlain(@RequestBody String xml) throws Exception {
-        String rootText = xmlParserService.parseAndGetRootText(xml);
-        return ResponseEntity.ok(rootText);
-    }
+    // // Convenience: allow posting as text/plain too, so curl is easy.
+    // @PostMapping(
+    //         path = "/parse",
+    //         consumes = MediaType.TEXT_PLAIN_VALUE,
+    //         produces = MediaType.TEXT_PLAIN_VALUE
+    // )
+    // public ResponseEntity<String> parsePlain(@RequestBody String xml) throws Exception {
+    //     String rootText = xmlParserService.parseAndGetRootText(xml);
+    //     return ResponseEntity.ok(rootText);
+    // }
 }
